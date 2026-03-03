@@ -1,0 +1,16 @@
+# High-Altitude Knowledge Bot - Dependencies
+# Python 3.10+
+
+# LLM & RAG
+langchain-ollama>=0.2.0
+langchain-chroma>=0.1.0
+langchain-core>=0.3.0
+
+# Vector Store
+chromadb>=0.5.0
+
+# Data handling
+pandas>=2.0.0
+
+# Web Dashboard
+streamlit>=1.35.0
